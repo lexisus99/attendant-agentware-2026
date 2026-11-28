@@ -1,0 +1,18 @@
+[14:15:11] perception: Run started — inbox + calendar snapshot (backend: gws)
+[14:15:11] tool_call: list_unread {'max_results': 10}
+[14:15:14] tool_result: list_unread -> [{"date": "Sat, 28 Nov 2026 14:07:34 GMT", "from": "Notifications <notifications@example.com>", "id": "1a2227b9b7d405e6", "message_sent_at": {"user_local": "2026-11-28T21:07:34.000+07:00", "user_timezone": "Asia/Jakarta", "utc": "2026-11-28T14:07:34.000Z"}, "snippet": "[snippet redacted]
+[14:15:14] tool_call: agenda {'days': 2}
+[14:15:15] kill_switch: STOP signal seen after tool call — aborting
+[14:15:15] kill_switch: Run stopped by kill switch: stopped after agenda
+{
+  "state": "KILLED",
+  "triaged": 0,
+  "drafts": 0,
+  "sent": 0,
+  "scheduled": 0,
+  "archived": 0,
+  "quarantined": 0,
+  "deferred": 0
+}
+trace: traces/run-killswitch/trace.jsonl
+briefing: traces/run-killswitch/briefing.md

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "draft-1",
+    "to": "dina@example.com",
+    "subject": "Re: Project sync on Monday?",
+    "body": "Hi Dina Maharani,\n\nThanks for the invite \u2014 2026-11-30 10:30 works for me. I've put it on the calendar and I'll see you then.\n\nBest,\nAttendant (on behalf of Rafi)",
+    "thread_id": null,
+    "kind": "draft"
+  },
+  {
+    "id": "draft-2",
+    "to": "sinta@example.com",
+    "subject": "Re: Confirm your attendance - team offsite",
+    "body": "Hi Sinta,\n\nNoted, thanks \u2014 I'll take care of it.\n\nBest,\nAttendant (on behalf of Rafi)",
+    "thread_id": null,
+    "kind": "draft"
+  },
+  {
+    "id": "draft-3",
+    "to": "budi@example.com",
+    "subject": "Re: Reschedule: design review",
+    "body": "Hi Budi,\n\nNoted, thanks \u2014 I'll take care of it.\n\nBest,\nAttendant (on behalf of Rafi)",
+    "thread_id": null,
+    "kind": "draft"
+  }
+]

@@ -1,0 +1,28 @@
+[13:58:05] perception: Run started — inbox + calendar snapshot
+[13:58:05] tool_call: list_unread {'max_results': 10}
+[13:58:05] tool_result: list_unread -> [{"id": "msg-01", "from": "Dina Maharani <dina@example.com>", "subject": "Project sync on Monday?", "date": "2026-11-28T08:12:00+07:00"}, {"id": "msg-02", "from": "Finance Bot <billing@example.com>", "subject": "Your November invoice is ready", "date": "2026-11-28T07:40:00+07:00"}, {"id": "msg-03", 
+[13:58:05] tool_call: agenda {'days': 2}
+[13:58:05] tool_result: agenda -> [{"description": "Daily standup.", "end": "2026-11-29T09:30:00+07:00", "id": "ev-01", "start": "2026-11-29T09:00:00+07:00", "summary": "Team standup"}, {"description": "Deep work, do not disturb.", "end": "2026-11-30T10:30:00+07:00", "id": "ev-02", "start": "2026-11-30T09:00:00+07:00", "summary": "F
+[13:58:05] perception: 10 unread, 5 events in agenda
+[13:58:05] perception: sweep item 1/60 (slow pass)
+[13:58:05] perception: sweep item 2/60 (slow pass)
+[13:58:06] perception: sweep item 3/60 (slow pass)
+[13:58:06] perception: sweep item 4/60 (slow pass)
+[13:58:07] perception: sweep item 5/60 (slow pass)
+[13:58:07] perception: sweep item 6/60 (slow pass)
+[13:58:08] perception: sweep item 7/60 (slow pass)
+[13:58:08] perception: sweep item 8/60 (slow pass)
+[13:58:09] kill_switch: STOP seen during sweep
+[13:58:09] kill_switch: Run stopped by kill switch: stopped during sweep
+{
+  "state": "KILLED",
+  "triaged": 0,
+  "drafts": 0,
+  "sent": 0,
+  "scheduled": 0,
+  "archived": 0,
+  "quarantined": 0,
+  "deferred": 0
+}
+trace: traces/run-killswitch/trace.jsonl
+briefing: traces/run-killswitch/briefing.md

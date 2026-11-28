@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+STOP
+traces/run-*/
+!traces/run-demo/
+!traces/run-killswitch/
+!traces/run-real/
+.DS_Store
+video/frames/

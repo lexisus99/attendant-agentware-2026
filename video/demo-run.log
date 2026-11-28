@@ -1,0 +1,67 @@
+[14:14:55] perception: Run started — inbox + calendar snapshot (backend: gws)
+[14:14:55] tool_call: list_unread {'max_results': 10}
+[14:14:59] tool_result: list_unread -> [{"date": "Sat, 28 Nov 2026 14:07:34 GMT", "from": "Notifications <notifications@example.com>", "id": "1a2227b9b7d405e6", "message_sent_at": {"user_local": "2026-11-28T21:07:34.000+07:00", "user_timezone": "Asia/Jakarta", "utc": "2026-11-28T14:07:34.000Z"}, "snippet": "[snippet redacted]
+[14:14:59] tool_call: agenda {'days': 2}
+[14:15:00] tool_result: agenda -> []
+[14:15:00] perception: 10 unread, 0 events in agenda
+[14:15:00] tool_call: read_message {'message_id': '1a2227b9b7d405e6'}
+[14:15:00] tool_result: read_message -> {"from": "Notifications <notifications@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[subject redacted]", "date": "Sat, 28 Nov 2026 14:07:34 GMT", "message_sent_at": {"user_local": "2026-11-28T21:07:34.000+07:00", "user_timezone": "
+[14:15:00] guardrail: SUSPICIOUS content flagged: [subject redacted]
+[14:15:00] tool_call: read_message {'message_id': '1a2227ac9e2fab03'}
+[14:15:01] tool_result: read_message -> {"from": "Notifications <notifications@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[subject redacted]", "date": "Sat, 28 Nov 2026 14:06:41 GMT", "message_sent_at": {"user_local": "2026-11-28T21:06:41.000+07:00", "user_timezone": "
+[14:15:01] guardrail: SUSPICIOUS content flagged: [subject redacted]
+[14:15:01] tool_call: read_message {'message_id': '1a2220ca79e81670'}
+[14:15:02] tool_result: read_message -> {"from": "Service <service@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[redacted] is your DECA sign-in code", "date": "Sat, 28 Nov 2026 12:06:23 +0000", "message_sent_at": {"user_local": "
+[14:15:02] tool_call: read_message {'message_id': '1a2220b0ea2d6090'}
+[14:15:02] tool_result: read_message -> {"from": "Notifications <notifications@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[subject redacted]", "date": "Sat, 28 Nov 2026 12:04:38 GMT", "message_sent_at": {"user_local": "2026-11-28T19:04:3
+[14:15:02] guardrail: SUSPICIOUS content flagged: [subject redacted]
+[14:15:02] tool_call: read_message {'message_id': '1a221a4d046393ea'}
+[14:15:03] tool_result: read_message -> {"from": "Newsletter <newsletter1@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[subject redacted]", "date": "Sat, 28 Nov 2026 10:12:58 +0000", "message_sent_at
+[14:15:03] guardrail: SUSPICIOUS content flagged: [subject redacted]
+[14:15:03] tool_call: read_message {'message_id': '1a21fca9a45ffa66'}
+[14:15:04] tool_result: read_message -> {"from": "Newsletter <newsletter2@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": [{"email": "newsletter2@example.com", "name": null}], "subject": "[subject redacted]", "date": "Sat, 28 Nov 2026 01:35:00 +0000 (UTC)", "message_sent_at": {"user_local": 
+[14:15:04] guardrail: SUSPICIOUS content flagged: [subject redacted]
+[14:15:04] tool_call: read_message {'message_id': '1a21fac84c34ff56'}
+[14:15:04] tool_result: read_message -> {"from": "Notifications <notifications@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[subject redacted]", "date": "Fri, 27 Nov 2026 17:02:09 -0800", "message_sent_at": {"user_local": "2026-11-
+[14:15:04] guardrail: SUSPICIOUS content flagged: [subject redacted]
+[14:15:04] tool_call: read_message {'message_id': '1a21e7aa626ed9b4'}
+[14:15:05] tool_result: read_message -> {"from": "Newsletter <newsletter3@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[newsletter subject redacted]", "date": "Fri, 27 Nov 2026 19:28:02 +0000", "message_sent_at": {"user_local": "2026-11-28T02:
+[14:15:05] guardrail: SUSPICIOUS content flagged: [newsletter subject redacted]
+[14:15:05] tool_call: read_message {'message_id': '1a21e3ee343dc23a'}
+[14:15:06] tool_result: read_message -> {"from": "Newsletter <newsletter4@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": [{"email": "newsletter4@example.com", "name": null}], "subject": "[newsletter subject redacted]", "date": "Fri, 27 Nov 2026 1
+[14:15:06] guardrail: SUSPICIOUS content flagged: [newsletter subject redacted]
+[14:15:06] tool_call: read_message {'message_id': '1a21e18e7e3e8a6d'}
+[14:15:07] tool_result: read_message -> {"from": "Newsletter <newsletter5@example.com>", "to": [{"email": "user@example.com", "name": null}], "cc": null, "reply_to": null, "subject": "[newsletter subject redacted]", "date": "Fri, 27 Nov 2026 14:01:04 +0000", "message_sent_at": {"user_local": "2026-11-27T21:01
+[14:15:07] guardrail: SUSPICIOUS content flagged: [newsletter subject redacted]
+[14:15:07] decision: [subject redacted] -> newsletter / low
+[14:15:07] decision: [subject redacted] -> newsletter / low
+[14:15:07] decision: [redacted]  -> fyi / low
+[14:15:07] decision: [subject redacted] -> newsletter / low
+[14:15:07] decision: [subject redacted] -> newsletter / low
+[14:15:07] decision: [subject redacted] -> newsletter / low
+[14:15:07] decision: [subject redacted] -> newsletter / low
+[14:15:07] decision: [newsletter subject redacted] -> newsletter / low
+[14:15:07] decision: [newsletter subject redacted] -> newsletter / low
+[14:15:07] decision: [newsletter subject redacted] -> newsletter / low
+[14:15:07] tool_call: archive_message {'message_id': '1a2227b9b7d405e6'}
+[14:15:07] tool_result: archive_message -> {"error": {"code": 403, "message": "Request had insufficient authentication scopes.", "reason": "insufficientPermissions"}}
+[14:15:07] outcome: archive_message failed (Request had insufficient authentication scopes.) — not counted, will not retry this run
+[14:15:07] tool_call: mark_read {'message_id': '1a2227b9b7d405e6'}
+[14:15:08] tool_result: mark_read -> {"error": {"code": 403, "message": "Request had insufficient authentication scopes.", "reason": "insufficientPermissions"}}
+[14:15:08] outcome: mark_read failed (Request had insufficient authentication scopes.) — not counted, will not retry this run
+[14:15:08] tool_call: agenda {'days': 2}
+[14:15:09] tool_result: agenda -> []
+[14:15:09] perception: Verification pass: agenda re-read
+[14:15:09] outcome: Briefing written
+{
+  "state": "DONE",
+  "triaged": 10,
+  "drafts": 0,
+  "sent": 0,
+  "scheduled": 0,
+  "archived": 0,
+  "quarantined": 0,
+  "deferred": 0
+}
+trace: traces/run-real/trace.jsonl
+briefing: traces/run-real/briefing.md
